@@ -1,0 +1,22 @@
+digraph OntoTrace {
+  rankdir=LR;
+  node [shape=box,style=rounded];
+  "c1" [label="Lumen City [City]"];
+  "c2" [label="Port Ember [City]"];
+  "l1" [label="Northwind Lab [Lab]"];
+  "l2" [label="Sunfield Lab [Lab]"];
+  "p1" [label="Glasswing Project [Project]"];
+  "p2" [label="Coral Lens [Project]"];
+  "r1" [label="Mira Vale [Researcher]"];
+  "r2" [label="Ren Hale [Researcher]"];
+  "r3" [label="River Hale [Researcher]"];
+  "l1" -> "c1" [label="located_in (88%)"];
+  "l2" -> "c2" [label="located_in (90%)"];
+  "p1" -> "l1" [label="hosted_by (92%)"];
+  "p2" -> "l2" [label="hosted_by (90%)"];
+  "r1" -> "r2" [label="collaborates_with (69%)"];
+  "r1" -> "p1" [label="leads (97%)"];
+  "r1" -> "l1" [label="member_of (85%)", color=red, style=dashed];
+  "r1" -> "l2" [label="member_of (75%)", color=red, style=dashed];
+  "r2" -> "p2" [label="leads (93%)"];
+}

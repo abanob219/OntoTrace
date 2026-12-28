@@ -1,0 +1,18 @@
+{
+  "fixture": "synthetic-fictional-v1",
+  "records": 18,
+  "accepted": 10,
+  "duplicates": 1,
+  "rejected": 7,
+  "edges": 9,
+  "conflicted_edges": 2,
+  "edge_precision": 1.0,
+  "edge_recall": 1.0,
+  "exact_status_sequence": true,
+  "exact_rejection_sequence": true,
+  "trusted_path_hops": 3,
+  "diagnostic_path_checked": true,
+  "conflict_and_threshold_filtered_path_checked": true,
+  "deterministic_byte_identical_runs": 30,
+  "mean_process_and_graph_ms": 3.107
+}
