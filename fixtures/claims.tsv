@@ -1,0 +1,19 @@
+# source	version	locator	subject	relation	object	confidence
+atlas	v1	row:1	M. Vale	leads	Glasswing	97
+atlas	v1	row:1	M. Vale	leads	Glasswing	97
+fieldnotes	v2	page:7	MV	leads	p1	81
+atlas	v1	row:2	Glasswing	hosted_by	NW Lab	92
+atlas	v1	row:3	Northwind	located_in	Lumen	88
+atlas	v1	row:4	RH	leads	Coral	93
+atlas	v1	row:5	Coral	hosted_by	Sunfield	90
+atlas	v1	row:6	Sunfield	located_in	Ember	90
+atlas	v1	row:7	Mira Vale	member_of	Northwind	85
+roster	v3	line:12	Mira Vale	member_of	Sunfield	75
+atlas	v1	row:8	R. Hale	leads	Coral	99
+atlas	v1	row:9	Mira Vale	member_of	Ghost Lab	99
+atlas	v1	row:10	Northwind	leads	Glasswing	99
+atlas	v1	row:11	Mira Vale	invented	Glasswing	99
+atlas	v1	row:12	Mira Vale	leads	Glasswing	999
+atlas	v1	row:1	Mira Vale	leads	p1	40
+not_enough_fields
+atlas	v1	row:13	Mira Vale	collaborates_with	RH	69

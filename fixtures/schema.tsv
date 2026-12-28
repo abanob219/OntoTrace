@@ -1,0 +1,10 @@
+# type and typed relation declarations (fictional science campus)
+type	Researcher
+type	Lab
+type	Project
+type	City
+relation	leads	Researcher	Project	many
+relation	member_of	Researcher	Lab	functional
+relation	hosted_by	Project	Lab	functional
+relation	located_in	Lab	City	functional
+relation	collaborates_with	Researcher	Researcher	many

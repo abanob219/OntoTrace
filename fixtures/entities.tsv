@@ -1,0 +1,10 @@
+# id	type	label	aliases
+r1	Researcher	Mira Vale	M. Vale|MV
+r2	Researcher	Ren Hale	R. Hale|RH
+r3	Researcher	River Hale	R. Hale|River
+l1	Lab	Northwind Lab	Northwind|NW Lab
+l2	Lab	Sunfield Lab	Sunfield|SF Lab
+p1	Project	Glasswing Project	Glasswing
+p2	Project	Coral Lens	Coral
+c1	City	Lumen City	Lumen
+c2	City	Port Ember	Ember
