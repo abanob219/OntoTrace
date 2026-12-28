@@ -1,0 +1,21 @@
+name: C++ correctness
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile with GCC
+        run: make -j2 all test
+      - name: Test independent synthetic fixture
+        run: python3 tools/evaluate.py --iterations 3
+      - name: Smoke-test scaling
+        run: python3 tools/benchmark.py --sizes 100 1000 --repeats 2
+      - name: Compile sanitizer build and run tests
+        run: |
+          g++ -g -O1 -std=c++17 -fsanitize=address,undefined -fno-omit-frame-pointer -Iinclude tests/test_graph.cpp src/ontotrace.cpp -o build/sanitized
+          ./build/sanitized
